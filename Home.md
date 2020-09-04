@@ -2,7 +2,7 @@
 
 Java Script API Reference Document
 
-## 1. Sign Data
+##  Sign Data
 + Mode:	Detached
 + Input Type:		Data
 + API:	
@@ -19,7 +19,7 @@ Java Script API Reference Document
   {"data":"Du1SAjmN2ILGZl0p+lOjeg2/MaAOM+4ced6nV5bU0aLdZAsKLpkMZgc6CpP8ShzLo9ymxlLnsa2NbM0pHZua75B7OnxBFzGNCU5RYLwKeEdr41KVERHmJgRlcUs1Yu4yfb3ot1rfeUZBZaDTCAcJgi4cfzcUrgAGLE3RTk  ZONyvqrXwPESRrTF/aKTbZxT7XTq4p0D7SofxEN5nTJoAheguXIxGw5oomHJp4mfL6rBMIfwmq9EFMlXxC/mslrv0Hh6DUWKnPYJdO1XTeo3PgyVkU2yWIuwA7jzG/0V7DehOPHs8Ym0Cu6TaGW8L4ffJJQyRwvcU1K2BvZF/xJl9LMA==","OP":"sign"}
   ```
   
-## 2. Sign Data
+##  Sign Data
 + Mode:		Enveloped
 + Input Type:		Data
 + API:	
@@ -36,7 +36,7 @@ Java Script API Reference Document
   {"data":"MIIFsAYJKoZIhvcNAQcCoIIFoTCCBZ0CAQExCzAJBgUrDgMCGgUAMCMGCSqGSIb3DQEHAaAWBBRleGFtcGxlIGRhdGEgdG8gc2lnbqCCA7EwggOtMIIClaADAgECAgQpfGHPMA0GCSqGSIb3DQEBCwUAMH8xCzAJBgNVBAYTAk5MMQswCQYDVQQIEwJHQTEpMCcGA1UEBxMgMjI1IEMgQS5KLkMgQm9zZSBSb2FkIEtPTEtBVEEtMjAxEjAQBgNVBAoTCU1TVEMgTHRkLjESMBAGA1UECxMJTVNUQyBMdGQuMRAwDgYDVQQDEwdNU1RDRFMxMB4XDTE0MDgyODA0NDgzMVoXDTI0MDkwOTA0NDgzMVowfzELMAkGA1UEBhMCTkwxCzAJBgNVBAgTAkdBMSkwJwYDVQQHEyAyMjUgQyBBLkouQyBCb3NlIFJvYWQgS09MS0FUQS0yMDESMBAGA1UEChMJTVNUQyBMdGQuMRIwEAYDVQQLEwlNU1RDIEx0ZC4xEDAOBgNVBAMTB01TVENEUzEwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQCZawi0OewRjdqQ8KFfKR8B/doCw37uy/gHksR6ACLtwmlnRNWaA8PELeo9mxWqQRsOjp99vlRR+9GUvQptMZvYlZw3XmCIhUkZt4IfQPem6jXeXoZHNReUvJ4yjQtNwJotQFNJuv/IkCb0UjHyj/6Z1lsjy0gQ7l/iGR56CDcsnVdmsSnHgn6Q/AoLlJF7RHfLG05P/sHGHCLtfZcgSWXaU5SRxzrczSbCtfDAcacDhbxaMWbtGVqTaV1FuLNfI7kvu46SG+CbTyv9CrBrRzQX+JQXl7xlkuEUlRkazarYmjNoorPy7jN7hTq4PVRw+KhaDSkmGYB2RVPwJeEAPoOvAgMBAAGjMTAvMA4GA1UdDwEB/wQEAwIGwDAdBgNVHQ4EFgQUAZmqmwkemTZ3qgvckz6CI5dO/YkwDQYJKoZIhvcNAQELBQADggEBAHDX2+9EmT6Hw5uG75tYQepBXzkaqPQ2SFhcl2qvzV3Kf+J8vQ/go3UEQB28hbVNegLXKQ6q0FAbHiUOevZb/T5wfhP7RLJacXNGZZNg/Gq5nlq+mOE/XfkoWAzATEWQYXjnlpJopPYQODkoAb3ExQMvP6vVnyMaNrI+GYp06ghoBv5m5xqpz0MBAIkbHu4jNAJ9qXcAoiVKhwpAHTQ2hjx5oWQNvHv5PYpUa3WH1lAKQ0B9awYJliJmgca/m3l4/QHlOmkq/uqlIY1dIRoLcIXMfCv3LA0rSM7tWqWm0tsvOJuIFeTsC6HtD8aaDSMdKdRoJ4u2aqtwULsmntAL2UcxggGvMIIBqwIBATCBhzB/MQswCQYDVQQGEwJOTDELMAkGA1UECBMCR0ExKTAnBgNVBAcTIDIyNSBDIEEuSi5DIEJvc2UgUm9hZCBLT0xLQVRBLTIwMRIwEAYDVQQKEwlNU1RDIEx0ZC4xEjAQBgNVBAsTCU1TVEMgTHRkLjEQMA4GA1UEAxMHTVNUQ0RTMQIEKXxhzzAJBgUrDgMCGgUAMA0GCSqGSIb3DQEBAQUABIIBAA7tUgI5jdiCxmZdKfpTo3oNvzGgDjPuHHnep1eW1NGi3WQLCi6ZDGYHOgqT/Eocy6PcpsZS57GtjWzNKR2bmu+Qezp8QRcxjQlOUWC8CnhHa+NSlRER5iYEZXFLNWLuMn296Lda33lGQWWg0wgHCYIuHH83FK4ABixN0U5GTjcr6q18DxEka0xf2ik22cU+106uKdA+0qH8RDeZ0yaAIXoLlyMRsOaKJhyaeJny+qwTCH8JqvRBTJV8Qv5rJa79B4eg1Fipz2CXTtV03qNz4MlZFNsliLsAO48xv9Few3oTjx7PGJtAruk2hlvC+H3ySUMkcL3FNStgb2Rf8SZfSzA=","OP":"signA"}
   ```
 
-## 3.		Verify Data
+## Verify Data
 + Mode:		Detached
 + Input Type:		Data
 + API: 
@@ -53,7 +53,7 @@ Java Script API Reference Document
   {"data":"True","OP":"verify"}
   ```
 
-## 4. Verify Data
+## Verify Data
 + Mode:		Enveloped
 + Input Type:		Data
 + API:		
@@ -70,7 +70,7 @@ Java Script API Reference Document
   {"data":"Signature : verified The eclosed plain text:example data to sign","OP":"verifyA"}
   ```
 
-## 5. Encrypt Data
+## Encrypt Data
 + Mode:		Detached
 + Input Type:		Data
 + API: 
@@ -87,7 +87,7 @@ Java Script API Reference Document
   {"data":"eneTuJn1zgAtEmOujwDWp887AO917aK1OzWrnnapVlALDDlwtjbU6RNA2nXQlSvK5F8xW2i0Nikc7PCBxFw8ZIv7VnDPuZS1AEkYtyQtT8ZRI6SG945mPDn17HcGccs4EziIChsatNg7T6PqNSEi6sFGHIe/+4iFirP1XXPPZqVVGUqEE6kMX35xnQlh323nOgdLREvU69wdogzokoYmAVtiHPlYIvxoN8a8Phskq5zU+HzD710HqGerJuct7DjiwHUsWajqSqGag3O60BLMorZj9g7DnU/2rEfQfWxcT42Mp+kJ08ZbMPpqvjy8wZlP6Zb7Zn8dxfz98FJAWZGLWw==","OP":"encrypt"}
   ```
   
-## 6. Encrypt Data
+## Encrypt Data
 + Mode:		Enveloped
 + Input Type:		Data
 + API:	
@@ -104,7 +104,7 @@ Java Script API Reference Document
   {"data":"MIIB+wYJKoZIhvcNAQcDoIIB7DCCAegCAQAxggGkMIIBoAIBADCBhzB/MQswCQYDVQQGEwJOTDELMAkGA1UECBMCR0ExKTAnBgNVBAcTIDIyNSBDIEEuSi5DIEJvc2UgUm9hZCBLT0xLQVRBLTIwMRIwEAYDVQQKEwlNU1RDIEx0ZC4xEjAQBgNVBAsTCU1TVEMgTHRkLjEQMA4GA1UEAxMHTVNUQ0RTMQIEKXxhzzANBgkqhkiG9w0BAQEFAASCAQCQOnWDIYaXTSrZIZQTk8k4Gm+ofDVgFtWH2XAqYhKE0NXahJBPev2FmiYh3uMfFK1FZtrn6+AXh1SerhUQVoJpew+mgds51qP/oyKuFVYmc+W4rnt7Gm3NM+h7TShURV0WRNbty+SPL4PrzcoL/PgucTRUBM2uBGUThj/IjR7gSUdCSs0RFPoM010wctQq8ojhGzHVM3OKV0E8u7YJbG+y3ctW05FMHfkHuKiX858BXQRUxENJ39QsuM38nA5GDIB86O6Q6Tg83Hq+GeOTLcBpWGi5FwA1xVXqz3CdJvHlBkHRog4WT/COIGl0W0D3AGvIjrTfyyXL29e2rdUg4oX7MDsGCSqGSIb3DQEHATAUBggqhkiG9w0DBwQITfaz+b1/JE2AGJ6LP7yyOJWlZmnQzB3PCH4yxbGJ+BdCdQ==","OP":"encryptA"}
     ````
 
-## 7. Decrypt Data
+## Decrypt Data
 + Mode:		Detached
 + Input Type:		Data
 + API: 
@@ -137,7 +137,7 @@ Java Script API Reference Document
   {"data":"example data to encrypt","OP":"decryptA"}
   ```
 
-## 9. Encrypt using Symmetric Key 
+## Encrypt using Symmetric Key 
 + Mode:		
 + Input Type:		Data
 + API: 
@@ -154,7 +154,7 @@ Java Script API Reference Document
   {"data":"{\"Key\":\"25lIT2BMrR6QBongcy+hblxQ7yncoN8FcgVEJ0C+AwU=\",\"IV\":\"X+8a/v9zkNSPi3RQt0mjVw==\",\"PlainText\":\"example data to encrypt\",\"CypherText\":\"g3gNMzcGIZUYQEo6MVPJYrss6e6T74ggiDy6/QLidGo=\"}","OP":"encryptT"}
   ```
 
-## 10. Decrypt using Symmetric Key 
+## Decrypt using Symmetric Key 
 + Mode:		
 + Input Type:		Data
 + API:	
@@ -170,7 +170,7 @@ Java Script API Reference Document
   {"data":"{\"Key\":\"25lIT2BMrR6QBongcy+hblxQ7yncoN8FcgVEJ0C+AwU=\",\"IV\":\"X+8a/v9zkNSPi3RQt0mjVw==\",\"PlainText\":\"example data to encrypt\",\"CypherText\":\"g3gNMzcGIZUYQEo6MVPJYrss6e6T74ggiDy6/QLidGo=\"}","OP":"encryptP"}
   ```
 
-## 11. Encrypt Using Public Key certificate passed as parameter 
+## Encrypt Using Public Key certificate passed as parameter 
 + Mode:		Enveloped
 + Input Type:		Data
 + API:		
@@ -187,7 +187,7 @@ Java Script API Reference Document
   ```json
   {"data":"MIIB+wYJKoZIhvcNAQcDoIIB7DCCAegCAQAxggGkMIIBoAIBADCBhzB/MQswCQYDVQQGEwJOTDELMAkGA1UECBMCR0ExKTAnBgNVBAcTIDIyNSBDIEEuSi5DIEJvc2UgUm9hZCBLT0xLQVRBLTIwMRIwEAYDVQQKEwlNU1RDIEx0ZC4xEjAQBgNVBAsTCU1TVEMgTHRkLjEQMA4GA1UEAxMHTVNUQ0RTMQIEPqtYczANBgkqhkiG9w0BAQEFAASCAQAKBCcPh0Hk9g+8vIVyxl+DKGFAWRRq4RVi7+/5gIlyjEEB1T8C2D/4UHR6UHNEJa+KxtA9Y02D508416axcJsLqeUCaW9Y8FfPZDX8hpUZZLVHpTCQNGTOkh5elOH7HLNjdIOp5CakzdLD8hq67zW6veNs8N+8i3PAHyRWkDt9xa5cYWcUZnoKnvTbHvJsA/Ivn6l+q6fgKKCkDpQIg0xAIyIiCc0UYqD2d/FYMZD+RV2Y2F0kNu6/pUu0XzYjYeFtxEQsBgnVo4ABvRVIUApUS1G882yryOY/s+AJG1zc3DM5umiMG8CXhnLMTn1Zf1wApfVARJGE4zuN/Zy3EZcdMDsGCSqGSIb3DQEHATAUBggqhkiG9w0DBwQIFc3PHOgf3FaAGMBg96AxpVnLXFyAVdjH/UqtPWw1GUavCg==","OP":"encryptP"}
   ```
-## 12. Sign File
+## Sign File
 + Mode:		
 + Input Type:		File
 + API:	
@@ -202,7 +202,7 @@ Java Script API Reference Document
   ```json
   {"data":"WrZVhBqwqQ/GPkuwtwZWn8FeZw9w65J6WdNzVMsX6Ea+cQ8pTkzPQOhDInaUCEN/J6N6+ApdMKNeT79Azh1rgT+bTQdE1sDd/5TBOU0Lv9eyhkVHX44C7fRkjk2PReJbIa66WfZg7KBbXG7cByArB0CYfUvP4639t0bA7V2UVXixLdaQZSsngcuOwjRF2K8zGd4vVURWybTtt8i8eBwXHqezp2OiaWdRKmsD/8LVrc6V3rkW/66YJ9kG/aNze06X1LrcSregCw302SzcCfpqGP6jBJqWIm6XoAujeHOjZ7MHjE0XX5yEKnM2uq4Be/ShxsXikuy3kOTkaG79X44o7w==","OP":"FileSign"}
   ```
-## 13. Verify Signed File
+## Verify Signed File
 + Mode:		
 + Input Type:		File
 + API:		
@@ -219,7 +219,7 @@ Java Script API Reference Document
   {"data":"True","OP":"FileVerify"}
   ```
 
-## 14. Encrypt File with system generated symmetric key
+## Encrypt File with system generated symmetric key
 + Mode:		
 + Input Type:		File
 + API:	
@@ -234,7 +234,7 @@ Java Script API Reference Document
   ```json
   {"data":"{\"Key\":\"D8JyUnuGq3veHiDF/h0dbbmTquNwVzs5NCaBIXI3pMU=\",\"File\":\"IAAAABTgY+rxOzaIuwWMTxvaQFaEXfaWx35TISpCCuhm5wFL0U4HrY8hD5fISUQaGGpt5DFxj/hPWEqDwzakC3oZPZc=\",\"FileName\":\"cot-test.txt\"}","OP":"FileEncrypt"}
   ```
-## 15. Encrypt File with user provided symmetric key
+## Encrypt File with user provided symmetric key
 + Mode:		
 + Input Type:		File
 + API:	
@@ -251,7 +251,7 @@ Java Script API Reference Document
   {"data":"{\"Key\":\"D8JyUnuGq3veHiDF/h0dbbmTquNwVzs5NCaBIXI3pMU=\",\"File\":\"IAAAAHaakewtGGKz/JQiAgBcbyS+JNGWIPhmUbYiyweZEw2s+6Wue33zmpdEJS1frp0iuMWuqFbmEP3kHhVK+UZIRwU=\",\"FileName\":\"cot-test.txt\"}","OP":"FileEncrypt"}
   ```
 
-## 16. Decrypt File 
+## Decrypt File 
 + Mode:		
 + Input Type:	File
 + API:
@@ -268,7 +268,7 @@ Java Script API Reference Document
   {"data":"cot-test.txt Decrypted","OP":"FileDecrypt"}
   ```
 
-## 17. Base64 Encode
+## Base64 Encode
 + API:	
   ```javascript
   Base64Encode(data);
@@ -283,7 +283,7 @@ Java Script API Reference Document
   {"data":"ZXhhbXBsZSB0ZXh0IHRvIGVuY29kZSBCQVNFNjQ=","OP":"Base64Encode"}
   ```
 
-## 18. Base64 Decode
+## Base64 Decode
 + API:	
   ```javascript
   Base64Decode(data);
@@ -298,7 +298,7 @@ Java Script API Reference Document
   {"data":"example text to encode BASE64","OP":"Base64Decode"}
   ```
 
-## 19. Generate Symmetric Key and IV for AES
+## Generate Symmetric Key and IV for AES
 + API:	
   ```javascript
   GetSymmetricKey();
