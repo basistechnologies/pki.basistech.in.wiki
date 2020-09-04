@@ -120,7 +120,7 @@ Java Script API Reference Document
   ```json
   {"data":"example data to encrypt","OP":"decrypt"}
   ```
-## 8. Decrypt Data
+## Decrypt Data
 + Mode:		Enveloped
 + Input Type:		Data
 + API:		
