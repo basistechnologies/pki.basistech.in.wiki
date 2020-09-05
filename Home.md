@@ -1,8 +1,8 @@
 # BASIS PKI Suite
 
-# A Light weight reference implementation: Cryptographic Operations Tester V 2.0
+# Demo reference implementation: Cryptographic Operations Tester V 2.0
 
-## Reference implementation for testing is available at https://pki.basistech.in. To integrate in your solutions please contact us at info@basistech.in.
+## Reference implementation for testing is available at https://pki.basistech.in. To know about the full features and integrate in your solutions please contact us at info@basistech.in.
 
 Java Script API Reference Document
 
